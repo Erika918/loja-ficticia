@@ -6,7 +6,8 @@ const products = [
   { id: 4, name: "Vestido Midi", price: 39.90, img: "image/vestido-midi.jpg" },
   { id: 5, name: "Vestido longo", price: 39.90, img: "image/vestido-longo.jpg" },
   { id: 6, name: "Saia", price: 39.90, img: "image/saia.jpg" },
-  { id: 7, name: "Short jeans", price: 39.90, img: "image/short-couro.jpg" },
+  { id: 7, name: "Short couro", price: 39.90, img: "image/short-couro.jpg" },
+  { id: 7, name: "Short couro", price: 39.90, img: "image/short-couro.jpg" },
   { id: 8, name: "Cropped", price: 39.90, img: "image/cropped.jpg" },
   { id: 8, name: "Cropped", price: 39.90, img: "image/cropped.jpg" }
 ];
